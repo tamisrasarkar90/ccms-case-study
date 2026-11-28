@@ -1,13 +1,3 @@
----
-title: CCMS Petition Triage
-emoji: ⚖️
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # CCMS petition triage: prototype
 
 This prototype reads a High Court petition PDF and says whether the **State**, the **Central** Government or a **Private** party must answer it. For State cases it also names the **one department** from `departments.csv` that files the counter affidavit. Each answer comes with a confidence score, the text it relied on, and a `needs_review` flag.
@@ -80,7 +70,9 @@ python scripts/train.py data/texts.json data/labels.csv
 
 ## Deploy
 
-The same Dockerfile works on Hugging Face Spaces (Docker SDK, port 7860), Render, Railway or Fly (`$PORT` is respected). On Spaces, push this repo to a new Docker Space. The YAML header above configures it. `.github/workflows/keepalive.yml` pings `/health` every 6 hours so a free Space doesn't sleep. Set the repo variable `APP_URL`.
+**Vercel (live deployment):** import this GitHub repo at vercel.com → New Project, then click Deploy. No settings are needed. `vercel.json` sends every route to `api/index.py`, which serves the FastAPI app. It is free, never sleeps, and accepts uploads up to 4.5 MB.
+
+**Anywhere with Docker:** `docker build -t ccms . && docker run -p 7860:7860 ccms`. This works on Render, Railway, Fly or a Government server, and respects `$PORT`.
 
 ## Limits
 

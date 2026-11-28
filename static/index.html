@@ -91,7 +91,9 @@ $('go').onclick = async () => {
     if (!r.ok) throw new Error(j.detail || r.statusText);
     show(j);
   } catch (e) {
-    $('out').hidden = true; $('error').hidden = false; $('error').textContent = 'Could not classify: ' + e.message;
+    $('out').hidden = true; $('error').hidden = false; $('error').textContent = (e instanceof TypeError)
+      ? 'The upload did not reach the server. Your network or browser may be blocking file uploads to this site. Try another network, or call the API directly.'
+      : 'Could not classify: ' + e.message;
   } finally { $('go').disabled = false; $('go').textContent = 'Classify'; }
 };
 

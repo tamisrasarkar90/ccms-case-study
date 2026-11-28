@@ -70,7 +70,7 @@ python scripts/train.py data/texts.json data/labels.csv
 
 ## Deploy
 
-**Vercel (live deployment):** import this GitHub repo at vercel.com → New Project, then click Deploy. No settings are needed. `vercel.json` sends every route to `api/index.py`, which serves the FastAPI app. It is free, never sleeps, and accepts uploads up to 4.5 MB.
+**Vercel (live deployment):** import this GitHub repo at vercel.com → New Project, then click Deploy. No settings are needed. `vercel.json` builds `app.py` with Vercel's Python runtime and sends every route to it. It is free, never sleeps, and accepts uploads up to 4.5 MB.
 
 **Anywhere with Docker:** `docker build -t ccms . && docker run -p 7860:7860 ccms`. This works on Render, Railway, Fly or a Government server, and respects `$PORT`.
 

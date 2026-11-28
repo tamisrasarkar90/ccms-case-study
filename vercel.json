@@ -1,9 +1,10 @@
 {
-  "functions": {
-    "api/index.py": {
-      "includeFiles": "{app.py,ccms/**,model/**,static/**}",
-      "maxDuration": 30
+  "builds": [
+    {
+      "src": "app.py",
+      "use": "@vercel/python",
+      "config": { "includeFiles": ["ccms/**", "model/**", "static/**"] }
     }
-  },
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
+  ],
+  "routes": [{ "src": "/(.*)", "dest": "app.py" }]
 }

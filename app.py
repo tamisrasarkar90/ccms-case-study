@@ -30,6 +30,15 @@ app = FastAPI(title="CCMS petition classifier", version="1.0")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET", "POST"], allow_headers=["*"])
 clf = Classifier()
 
+
+@app.middleware("http")
+async def strip_platform_prefix(request, call_next):
+    # Some serverless hosts forward requests as /api/index/<path>; serve them as /<path>.
+    path = request.scope.get("path", "")
+    if path.startswith("/api/index"):
+        request.scope["path"] = path[len("/api/index"):] or "/"
+    return await call_next(request)
+
 PUBLIC_FIELDS = ("party", "department", "confidence", "needs_review", "evidence", "reason")
 
 

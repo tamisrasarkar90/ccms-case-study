@@ -1,0 +1,182 @@
+file,labelled_by,labelled_on,party,department,issues
+B02-0007.pdf,CELL-2,2026-10-04,State,Finance,both State and Union respondents: label State is a judgement call
+B02-0008.pdf,AUTO,2026-12-03,State,Finance,label dated in the future (2026-12-03)
+B02-0010.pdf,CELL-3,2026-01-11,State,Finance,both State and Union respondents: label State is a judgement call
+B02-0014.pdf,CELL-3,2026-12-14,State,Finance,label dated in the future (2026-12-14)
+B03-0040.pdf,CELL-2,2026-12-04,State,Municipal Administration and Water Supply,label dated in the future (2026-12-04)
+B03-0041.pdf,CELL-1,2026-12-01,State,Municipal Administration and Water Supply,label dated in the future (2026-12-01)
+B06-0002.pdf,CELL-2,2026-12-06,State,Adi Dravidar and Tribal Welfare,label dated in the future (2026-12-06)
+B06-0011.pdf,AUTO,2026-12-13,State,Adi Dravidar and Tribal Welfare,label dated in the future (2026-12-13)
+B07-0019.pdf,AUTO,2026-12-02,State,Energy,label dated in the future (2026-12-02)
+B08-0002.pdf,CELL-2,2026-11-30,State,Welfare of Differently Abled Persons,label dated in the future (2026-11-30)
+B10-0012.pdf,CELL-3,2026-01-25,State,Labour and Employment,old department name 'Labour and Employment' -> 'Labour Welfare and Skill Development'
+B10-0022.pdf,CELL-1,2026-06-09,State,Labour and Employment,old department name 'Labour and Employment' -> 'Labour Welfare and Skill Development'
+B11-0002.pdf,CELL-1,2026-11-15,State,Revenue and Disaster Management,both State and Union respondents: label State is a judgement call
+B11-0003.pdf,CELL-1,2026-02-13,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0005.pdf,CELL-1,2026-05-13,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0009.pdf,CELL-1,2026-01-22,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0010.pdf,CELL-1,2026-04-27,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0013.pdf,CELL-1,2026-01-28,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0018.pdf,CELL-3,2026-05-12,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0019.pdf,CELL-3,2026-03-07,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0020.pdf,CELL-3,2026-06-24,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0025.pdf,CELL-1,2026-05-19,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0026.pdf,CELL-1,2026-01-21,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0028.pdf,CELL-1,2026-03-31,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0038.pdf,CELL-3,2026-01-27,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0040.pdf,CELL-1,2026-04-22,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0041.pdf,CELL-1,2026-02-05,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0042.pdf,CELL-3,2026-02-27,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0043.pdf,CELL-1,2026-02-07,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0049.pdf,CELL-3,2026-02-19,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0053.pdf,CELL-3,2026-03-24,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0054.pdf,CELL-3,2026-05-14,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management'
+B11-0055.pdf,CELL-3,2026-03-06,State,Revenue,old department name 'Revenue' -> 'Revenue and Disaster Management' | both State and Union respondents: label State is a judgement call
+B12-0011.pdf,CELL-2,2026-05-26,State,Highways and Minor Ports,both State and Union respondents: label State is a judgement call
+B12-0015.pdf,CELL-1,2026-12-08,State,Highways and Minor Ports,label dated in the future (2026-12-08)
+B13-0009.pdf,CELL-1,2026-12-01,State,"Home, Prohibition and Excise",label dated in the future (2026-12-01)
+B13-0016.pdf,CELL-1,2026-09-27,State,"Home, Prohibition and Excise",both State and Union respondents: label State is a judgement call
+B13-0039.pdf,CELL-1,2026-11-08,State,"Home, Prohibition and Excise",both State and Union respondents: label State is a judgement call
+B17-0004.pdf,AUTO,2026-12-02,State,Health and Family Welfare,label dated in the future (2026-12-02)
+B17-0010.pdf,CELL-2,2026-03-28,State,Health and Family Welfare,both State and Union respondents: label State is a judgement call
+B17-0023.pdf,CELL-3,2026-11-12,State,Health and Family Welfare,both State and Union respondents: label State is a judgement call
+B18-0003.pdf,CELL-3,2026-12-03,State,Human Resource Management,label dated in the future (2026-12-03)
+B18-0010.pdf,CELL-1,2026-10-21,State,Human Resource Management,both State and Union respondents: label State is a judgement call
+B18-0012.pdf,CELL-1,2026-05-26,State,Personnel and Administrative Reforms,old department name 'Personnel and Administrative Reforms' -> 'Human Resource Management'
+B18-0017.pdf,CELL-1,2026-04-07,State,Personnel and Administrative Reforms,old department name 'Personnel and Administrative Reforms' -> 'Human Resource Management'
+B18-0020.pdf,CELL-3,2026-04-28,State,Personnel and Administrative Reforms,old department name 'Personnel and Administrative Reforms' -> 'Human Resource Management'
+B18-0022.pdf,CELL-1,2026-03-17,State,Personnel and Administrative Reforms,old department name 'Personnel and Administrative Reforms' -> 'Human Resource Management'
+B18-0025.pdf,CELL-1,2026-12-15,State,Human Resource Management,label dated in the future (2026-12-15)
+B19-0003.pdf,CELL-3,2026-05-13,State,Industries,"old department name 'Industries' -> 'Industries, Investment Promotion and Commerce'"
+B19-0016.pdf,CELL-3,2026-05-12,State,Industries,"old department name 'Industries' -> 'Industries, Investment Promotion and Commerce'"
+B19-0018.pdf,CELL-1,2026-03-05,State,Industries,"old department name 'Industries' -> 'Industries, Investment Promotion and Commerce'"
+B19-0019.pdf,CELL-1,2026-12-07,State,Natural Resources,label dated in the future (2026-12-07)
+B19-0023.pdf,CELL-3,2026-06-27,State,Industries,"old department name 'Industries' -> 'Industries, Investment Promotion and Commerce'"
+B20-0014.pdf,AUTO,2026-12-11,State,Planning and Development,label dated in the future (2026-12-11)
+B21-0007.pdf,CELL-3,2026-09-01,State,"Industries, Investment Promotion and Commerce",both State and Union respondents: label State is a judgement call
+B21-0010.pdf,CELL-3,2026-03-09,State,Industries,"old department name 'Industries' -> 'Industries, Investment Promotion and Commerce'"
+B21-0014.pdf,CELL-3,2026-01-27,State,Industries,"old department name 'Industries' -> 'Industries, Investment Promotion and Commerce'"
+B26-0003.pdf,CELL-3,2026-12-15,State,Public Works,label dated in the future (2026-12-15)
+B26-0008.pdf,CELL-3,2026-12-06,State,Public Works,label dated in the future (2026-12-06)
+B26-0013.pdf,AUTO,2026-12-03,State,Public Works,label dated in the future (2026-12-03)
+B27-0001.pdf,CELL-3,2026-06-15,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment' | both State and Union respondents: label State is a judgement call
+B27-0002.pdf,CELL-1,2026-04-17,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment'
+B27-0004.pdf,CELL-1,2026-05-15,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment'
+B27-0009.pdf,CELL-1,2026-06-05,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment' | both State and Union respondents: label State is a judgement call
+B27-0014.pdf,CELL-1,2026-06-07,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment' | both State and Union respondents: label State is a judgement call
+B27-0021.pdf,CELL-1,2026-06-11,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment' | both State and Union respondents: label State is a judgement call
+B27-0022.pdf,CELL-3,2026-06-13,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment' | both State and Union respondents: label State is a judgement call
+B27-0023.pdf,CELL-2,2026-12-10,State,Social Welfare and Women Empowerment,label dated in the future (2026-12-10)
+B27-0024.pdf,CELL-3,2026-06-22,State,Social Welfare and Nutritious Meal Programme,old department name 'Social Welfare and Nutritious Meal Programme' -> 'Social Welfare and Women Empowerment' | both State and Union respondents: label State is a judgement call
+B28-0003.pdf,CELL-1,2026-02-24,State,"Backward Classes, Most Backward Classes and Minorities Welfare","old department name 'Backward Classes, Most Backward Classes and Minorities Welfare' -> 'Backward Classes and Minorities Welfare'"
+B31-0003.pdf,CELL-1,2026-06-04,State,Agriculture,old department name 'Agriculture' -> 'Agriculture and Farmers Welfare'
+B31-0017.pdf,CELL-1,2026-04-05,State,Agriculture,old department name 'Agriculture' -> 'Agriculture and Farmers Welfare'
+B32-0002.pdf,AUTO,2026-12-04,State,Handlooms and Textiles,label dated in the future (2026-12-04)
+B33-0012.pdf,CELL-3,2026-03-03,State,Water Resources,both State and Union respondents: label State is a judgement call
+B34-0003.pdf,CELL-2,2026-04-07,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (The Tamil Nadu Cricket Association, rep. by its Se)"
+B34-0009.pdf,CELL-3,2026-08-13,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (The Tamil Nadu Mercantile Bank Ltd., rep. by its M)"
+B34-0011.pdf,CELL-2,2026-07-20,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (The Tamil Nadu Mercantile Bank Ltd., rep. by its M)"
+B34-0012.pdf,CELL-3,2026-06-24,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (Tamil Nadu Hotels Association, rep. by its Preside)"
+B34-0016.pdf,CELL-2,2026-06-16,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (Tamil Nadu Hotels Association, rep. by its Preside)"
+B34-0017.pdf,CELL-2,2026-06-11,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (The Tamil Nadu Cricket Association, rep. by its Se)"
+B34-0020.pdf,CELL-2,2026-09-21,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (The Tamil Nadu Mercantile Bank Ltd., rep. by its M)"
+B34-0022.pdf,CELL-2,2026-07-16,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (Tamil Nadu Hotels Association, rep. by its Preside)"
+B34-0023.pdf,CELL-2,2026-03-11,State,"Co-operation, Food and Consumer Protection","label says State but respondents are Private (The Tamil Nadu Mercantile Bank Ltd., rep. by its M)"
+B35-0007.pdf,CELL-3,2026-12-08,State,School Education,label dated in the future (2026-12-08)
+B35-0009.pdf,CELL-1,2026-10-15,State,School Education,both State and Union respondents: label State is a judgement call
+B35-0029.pdf,CELL-2,2026-03-25,State,School Education,both State and Union respondents: label State is a judgement call
+B35-0046.pdf,CELL-2,2026-03-31,State,School Education,both State and Union respondents: label State is a judgement call
+B35-0052.pdf,CELL-1,2026-10-09,State,School Education,both State and Union respondents: label State is a judgement call
+B36-0005.pdf,AUTO,2026-11-30,State,"Animal Husbandry, Dairying and Fisheries",label dated in the future (2026-11-30)
+B90-0004.pdf,CELL-2,2026-08-26,Private,,"label says Private but respondents are State (K. Rajammal; The Secretary to Government, Human Resource Manage; The Tahsildar, Rasipuram Taluk, Thanjavur District)"
+B90-0007.pdf,CELL-2,2026-06-02,Private,,"label says Private but respondents are Central (Union of India, rep. by its Secretary, Ministry of; The General Manager, Southern Railway, Park Town, )"
+B90-0019.pdf,CELL-1,2026-05-12,Private,,"label says Private but respondents are State (K. Rajammal; The Superintending Engineer, TNEB, Ramanathapuram )"
+B90-0024.pdf,CELL-2,2026-12-05,Private,,label dated in the future (2026-12-05)
+B90-0034.pdf,CELL-1,2026-08-09,Private,,"label says Private but respondents are State (K. Rajammal; Government of Tamil Nadu, rep. by its Principal Se)"
+B90-0037.pdf,CELL-2,2026-06-16,Private,,"label says Private but respondents are Central (Union of India, rep. by its Secretary, Ministry of; The Regional Passport Officer, Madurai)"
+B90-0052.pdf,CELL-3,2026-08-18,Private,,"label says Private but respondents are State (S. Ganesan; The Commissioner, Usilampatti Municipality)"
+B90-0060.pdf,CELL-2,2026-09-10,Private,,"label says Private but respondents are State (S. Ganesan; Government of Tamil Nadu, rep. by its Principal Se)"
+B90-0066.pdf,CELL-2,2026-09-17,Private,,"label says Private but respondents are Central (State Bank of India, rep. by its Branch Manager, U)"
+B90-0072.pdf,CELL-2,2026-08-02,Private,,"label says Private but respondents are Central (Central University of Tamil Nadu, rep. by its Regi)"
+B90-0078.pdf,CELL-2,2026-11-15,Private,,"label says Private but respondents are Central (Life Insurance Corporation of India, rep. by its S)"
+B90-0083.pdf,CELL-3,2026-12-04,Private,,label dated in the future (2026-12-04)
+B90-0085.pdf,CELL-3,2026-12-02,Private,,label dated in the future (2026-12-02)
+B90-0087.pdf,CELL-2,2026-06-17,Private,,"label says Private but respondents are State (M/s. Sri Lakshmi Agencies, rep. by its Proprietor; The Principal Secretary to Government, Revenue & D)"
+B90-0094.pdf,CELL-2,2026-06-08,Private,,"label says Private but respondents are Central (Central University of Tamil Nadu, rep. by its Regi)"
+B90-0104.pdf,CELL-1,2026-12-09,Private,,label dated in the future (2026-12-09)
+B90-0111.pdf,CELL-3,2026-12-03,Private,,label dated in the future (2026-12-03)
+B90-0115.pdf,CELL-2,2026-02-24,Private,,"label says Private but respondents are Central (Life Insurance Corporation of India, rep. by its S; R. Selvi)"
+B90-0127.pdf,CELL-2,2026-03-24,Private,,"label says Private but respondents are Central (Central University of Tamil Nadu, rep. by its Regi)"
+B90-0154.pdf,CELL-3,2026-12-02,Private,,label dated in the future (2026-12-02)
+B90-0155.pdf,CELL-2,2026-11-30,Private,,label dated in the future (2026-11-30)
+B90-0184.pdf,CELL-1,2026-04-20,Private,,"label says Private but respondents are State (M/s. Sri Lakshmi Agencies, rep. by its Proprietor; The State of Tamil Nadu, rep. by its Principal Sec)"
+B90-0187.pdf,CELL-1,2026-06-22,Private,,"label says Private but respondents are State (S. Ganesan; Government of Tamil Nadu, rep. by its Principal Se)"
+B90-0203.pdf,CELL-2,2026-08-19,Private,,"label says Private but respondents are Central (Indian Oil Corporation Ltd., rep. by its Chief Are)"
+B90-0210.pdf,CELL-3,2026-09-21,Private,,"label says Private but respondents are Central (The Principal Commissioner of Income Tax, Kanyakum)"
+B90-0227.pdf,CELL-1,2026-02-28,Private,,"label says Private but respondents are State (K. Rajammal; The State of Tamil Nadu, rep. by its Additional Ch)"
+B90-0244.pdf,CELL-2,2026-10-29,Private,,"label says Private but respondents are State (K. Rajammal; The Chief Educational Officer, Kanyakumari; The Tahsildar, Attur Taluk, Cuddalore District)"
+B90-0252.pdf,CELL-2,2026-03-25,Private,,"label says Private but respondents are Central (The Regional Provident Fund Commissioner, Employee)"
+B90-0253.pdf,CELL-2,2026-11-08,Private,,"label says Private but respondents are Central (Indian Oil Corporation Ltd., rep. by its Chief Are; R. Selvi)"
+B90-0262.pdf,CELL-2,2026-07-14,Private,,"label says Private but respondents are Central (Union of India, rep. by its Secretary, Ministry of; The General Manager, Southern Railway, Park Town, )"
+B90-0264.pdf,CELL-2,2026-02-04,Private,,"label says Private but respondents are Central (Union of India, rep. by its Secretary, Ministry of; The Regional Passport Officer, Madurai)"
+B90-0267.pdf,CELL-2,2026-04-28,Private,,"label says Private but respondents are Central (The Principal Commissioner of Income Tax, Theni)"
+B90-0294.pdf,CELL-2,2026-03-14,Private,,"label says Private but respondents are Central (Life Insurance Corporation of India, rep. by its S)"
+B90-0309.pdf,CELL-2,2026-10-03,Private,,"label says Private but respondents are State (S. Ganesan; The Principal Secretary to Government, Industries,; The Joint Registrar of Co-operative Societies, Tha)"
+B90-0312.pdf,CELL-3,2026-02-14,Private,,"label says Private but respondents are State (M/s. Sri Lakshmi Agencies, rep. by its Proprietor; The State of Tamil Nadu, rep. by its Principal Sec; The District Panchayat Officer, Pudukkottai)"
+B90-0319.pdf,CELL-2,2026-05-21,Private,,"label says Private but respondents are Central (The Regional Provident Fund Commissioner, Employee)"
+B90-0322.pdf,CELL-3,2026-06-04,Private,,"label says Private but respondents are State (S. Ganesan; The Commissioner, Hindu Religious and Charitable E; The District Educational Officer, Lalgudi)"
+B90-0324.pdf,CELL-1,2026-11-29,Private,,label dated in the future (2026-11-29)
+B90-0328.pdf,CELL-2,2026-03-23,Private,,"label says Private but respondents are Central (The Principal Commissioner of Income Tax, Virudhun)"
+B90-0335.pdf,CELL-3,2026-12-05,Private,,label dated in the future (2026-12-05)
+B90-0339.pdf,CELL-1,2026-12-03,Private,,label dated in the future (2026-12-03)
+B90-0341.pdf,CELL-3,2026-04-28,Private,,"label says Private but respondents are State (M/s. Sri Lakshmi Agencies, rep. by its Proprietor; The Assistant Commissioner (ST), Theni; The District Adi Dravidar and Tribal Welfare Offic)"
+B90-0352.pdf,CELL-1,2026-03-20,Private,,"label says Private but respondents are State (M/s. Sri Lakshmi Agencies, rep. by its Proprietor; The Principal Secretary to Government, Revenue and; The District Collector, Krishnagiri District, Kris)"
+B90-0358.pdf,CELL-2,2026-06-11,Private,,"label says Private but respondents are Central (Indian Oil Corporation Ltd., rep. by its Chief Are)"
+B91-0001.pdf,CELL-3,2026-06-21,Central,,both State and Union respondents: label Central is a judgement call
+B91-0005.pdf,CELL-1,2026-05-04,Central,,both State and Union respondents: label Central is a judgement call
+B91-0008.pdf,CELL-2,2026-12-08,Central,,label dated in the future (2026-12-08)
+B91-0009.pdf,CELL-3,2026-06-09,Central,,both State and Union respondents: label Central is a judgement call
+B91-0020.pdf,CELL-2,2026-06-13,Central,,both State and Union respondents: label Central is a judgement call
+B91-0021.pdf,CELL-1,2026-02-09,Central,,both State and Union respondents: label Central is a judgement call
+B91-0043.pdf,CELL-1,2026-06-22,Central,,both State and Union respondents: label Central is a judgement call
+B91-0062.pdf,CELL-1,2026-06-11,Central,,both State and Union respondents: label Central is a judgement call
+B91-0063.pdf,CELL-2,2026-09-11,Central,,both State and Union respondents: label Central is a judgement call
+B91-0064.pdf,CELL-1,2026-12-11,Central,,label dated in the future (2026-12-11)
+B91-0077.pdf,CELL-1,2026-05-19,Central,,both State and Union respondents: label Central is a judgement call
+B91-0081.pdf,CELL-1,2026-12-04,Central,,label dated in the future (2026-12-04)
+B91-0083.pdf,CELL-3,2026-12-10,Central,,label dated in the future (2026-12-10)
+B91-0087.pdf,CELL-1,2026-06-18,Central,,both State and Union respondents: label Central is a judgement call
+B91-0088.pdf,CELL-3,2026-12-01,Central,,label dated in the future (2026-12-01)
+B91-0091.pdf,CELL-1,2026-12-04,Central,,label dated in the future (2026-12-04)
+B91-0093.pdf,CELL-1,2026-03-15,Central,,both State and Union respondents: label Central is a judgement call
+B91-0094.pdf,CELL-1,2026-06-07,Central,,both State and Union respondents: label Central is a judgement call
+B91-0099.pdf,CELL-1,2026-10-06,Central,,both State and Union respondents: label Central is a judgement call
+B91-0103.pdf,CELL-1,2026-04-05,Central,,both State and Union respondents: label Central is a judgement call
+B91-0105.pdf,CELL-2,2026-02-14,Central,,both State and Union respondents: label Central is a judgement call
+B91-0117.pdf,CELL-1,2026-02-22,Central,,both State and Union respondents: label Central is a judgement call
+B91-0120.pdf,CELL-1,2026-06-28,Central,,both State and Union respondents: label Central is a judgement call
+B91-0129.pdf,CELL-2,2026-11-20,Central,,both State and Union respondents: label Central is a judgement call
+B91-0154.pdf,CELL-3,2026-05-28,Central,,both State and Union respondents: label Central is a judgement call
+B91-0159.pdf,CELL-3,2026-06-05,Central,,both State and Union respondents: label Central is a judgement call
+B91-0163.pdf,CELL-1,2026-03-07,Central,,both State and Union respondents: label Central is a judgement call
+B91-0164.pdf,CELL-1,2026-03-14,Central,,both State and Union respondents: label Central is a judgement call
+B91-0171.pdf,CELL-3,2026-12-12,Central,,label dated in the future (2026-12-12)
+B91-0172.pdf,CELL-2,2026-12-12,Central,,label dated in the future (2026-12-12)
+B91-0179.pdf,CELL-2,2026-05-11,Central,,both State and Union respondents: label Central is a judgement call
+B91-0188.pdf,CELL-3,2026-04-08,Central,,both State and Union respondents: label Central is a judgement call
+B91-0197.pdf,CELL-1,2026-06-04,Central,,both State and Union respondents: label Central is a judgement call
+B91-0200.pdf,CELL-3,2026-10-28,Central,,both State and Union respondents: label Central is a judgement call
+B91-0209.pdf,CELL-1,2026-10-03,Central,,both State and Union respondents: label Central is a judgement call
+B91-0210.pdf,CELL-2,2026-03-09,Central,,both State and Union respondents: label Central is a judgement call
+B91-0213.pdf,CELL-1,2026-06-10,Central,,both State and Union respondents: label Central is a judgement call
+B91-0218.pdf,CELL-1,2026-06-21,Central,,both State and Union respondents: label Central is a judgement call
+B91-0228.pdf,CELL-2,2026-11-29,Central,,label dated in the future (2026-11-29)
+B99-0001.pdf,CELL-1,2026-11-28,State,,State case with no department
+B99-0002.pdf,CELL-1,2026-05-31,State,,State case with no department
+B99-0003.pdf,CELL-3,2026-01-22,State,,State case with no department
+B99-0004.pdf,CELL-2,2026-08-03,State,,State case with no department
+B99-0005.pdf,CELL-3,2026-06-08,State,,State case with no department
+B99-0006.pdf,CELL-1,2026-03-23,State,,State case with no department
+B99-0007.pdf,CELL-1,2026-11-23,State,,State case with no department
+B99-0008.pdf,CELL-2,2026-11-26,State,,State case with no department
+B99-0009.pdf,CELL-2,2026-07-19,State,,State case with no department

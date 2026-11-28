@@ -1,0 +1,383 @@
+254 {'State': 84, 'Private': 132, 'Central': 38} <PERSON>
+43 {'State': 3, 'Private': 40} Tamil Nadu Hotels Association
+43 {'Private': 43} M/s. Sri Balaji Textiles Pvt. Ltd.
+42 {'State': 41, 'Private': 1} The Commissioner
+42 {'State': 42} The District Social Welfare Officer
+42 {'State': 41, 'Central': 1} The Executive Engineer, PWD (Buildings)
+42 {'Private': 42} M/s. Annai Constructions
+41 {'State': 40, 'Central': 1} The Member Secretary, Local Planning Authority
+38 {'State': 4, 'Private': 34} The Tamil Nadu Mercantile Bank Ltd.
+34 {'State': 24, 'Central': 10} The Joint Director of Health Services
+33 {'Private': 33} The Correspondent, St. Mary's Matriculation Higher Secondary School
+33 {'Private': 33} The President
+32 {'State': 32} The Sub Registrar
+31 {'State': 30, 'Central': 1} M/s. Sri Balaji Builders
+31 {'Private': 3, 'Central': 28} Life Insurance Corporation of India
+30 {'State': 29, 'Central': 1} Greater Chennai Corporation, Ripon Buildings
+27 {'State': 27} The Executive Engineer, Water Resources Department
+27 {'Private': 27} The Secretary, Sri Meenakshi Educational Trust
+26 {'State': 2, 'Private': 24} The Tamil Nadu Cricket Association, Chepauk
+26 {'Private': 3, 'Central': 23} Indian Oil Corporation Ltd.
+25 {'State': 25} The Secretary to Government, Municipal Administration and Water Supply Department, Secretariat, Fort St. George
+24 {'State': 24} Tamil Nadu Pollution Control Board, Guindy
+23 {'State': 10, 'Central': 13} Union of India, Ministry of Rural Development
+23 {'State': 23} The Principal Secretary to Government, Commercial Taxes & Registration Department, Secretariat, Fort St. George
+23 {'Private': 3, 'Central': 20} Central University of Tamil Nadu
+22 {'State': 19, 'Private': 1, 'Central': 2} The District Panchayat Officer
+22 {'Private': 2, 'Central': 20} Union of India, Ministry of Railways, Rail Bhavan
+22 {'Private': 2, 'Central': 20} The General Manager, Southern Railway, Park Town
+22 {'Private': 2, 'Central': 20} Union of India, Ministry of External Affairs
+22 {'Private': 2, 'Central': 20} The Regional Passport Officer
+21 {'State': 19, 'Private': 1, 'Central': 1} The District Adi Dravidar and Tribal Welfare Officer
+21 {'Private': 2, 'Central': 19} The Regional Provident Fund Commissioner, Employees' Provident Fund Organisation
+20 {'State': 19, 'Central': 1} The Regional Transport Officer
+20 {'State': 20} The State of Tamil Nadu, Labour Welfare and Skill Development Department, Fort St. George
+18 {'State': 17, 'Private': 1} The District Educational Officer
+18 {'State': 18} The Director of School Education, College Road
+18 {'Central': 18} National Highways Authority of India
+18 {'Central': 18} Bharat Sanchar Nigam Ltd.
+17 {'State': 15, 'Private': 1, 'Central': 1} The Chief Educational Officer
+17 {'Private': 3, 'Central': 14} The Principal Commissioner of Income Tax
+16 {'State': 16} The District Differently Abled Welfare Officer
+16 {'State': 15, 'Private': 1} The Assistant Commissioner (ST)
+16 {'State': 16} The State of Tamil Nadu, Planning and Development Department, Fort St. George
+15 {'State': 13, 'Central': 2} The District Forest Officer
+15 {'State': 13, 'Central': 2} The State of Tamil Nadu, Rural Development and Panchayat Raj Department, Fort St. George
+15 {'State': 15} The Block Development Officer
+15 {'State': 14, 'Private': 1} The State of Tamil Nadu, School Education Department, Fort St. George
+15 {'State': 5, 'Central': 10} The Additional Chief Secretary to Government, Social Welfare & Women Empowerment Department, Secretariat, Fort St. George
+14 {'State': 14} The Executive Officer, Arulmigu Mariamman Temple
+14 {'State': 7, 'Central': 7} Union of India, Ministry of Home Affairs
+14 {'State': 14} The State of Tamil Nadu, Municipal Administration and Water Supply Department, Fort St. George
+14 {'Private': 1, 'Central': 13} State Bank of India
+14 {'Central': 14} The Kendriya Vidyalaya Sangathan, Regional Office
+12 {'State': 12} The Secretary to Government, Housing & Urban Development Department, Secretariat, Fort St. George
+12 {'State': 12} The Registrar, Erode University
+12 {'State': 12} The Revenue Divisional Officer
+12 {'State': 10, 'Private': 1, 'Central': 1} The State of Tamil Nadu, Energy Department, Fort St. George
+11 {'State': 11} The Dean, Government Medical College Hospital
+10 {'State': 10} Tamil Nadu Housing Board, Nandanam
+10 {'State': 10} The State of Tamil Nadu, Revenue and Disaster Management Department, Fort St. George
+10 {'State': 10} The State of Tamil Nadu, Home, Prohibition and Excise Department, Fort St. George
+9 {'State': 9} The State of Tamil Nadu, Housing and Urban Development Department, Fort St. George
+9 {'State': 9} The Joint Registrar of Co-operative Societies
+9 {'State': 4, 'Private': 5} M/s. Sri Lakshmi Agencies
+9 {'State': 2, 'Central': 7} Union of India, Ministry of Finance
+9 {'State': 8, 'Central': 1} The State of Tamil Nadu, Higher Education Department, Fort St. George
+8 {'State': 8} The Principal, Government Arts College
+8 {'State': 8} The Superintendent of Police
+8 {'State': 7, 'Private': 1} The State of Tamil Nadu, Transport Department, Fort St. George
+8 {'State': 8} The Commissioner of Police
+8 {'State': 7, 'Private': 1} The Superintending Engineer, TNEB
+8 {'State': 8} The District Supply Officer
+8 {'State': 8} The Director of Collegiate Education
+8 {'State': 7, 'Central': 1} The Director of Public Instruction (DPI), College Road
+8 {'State': 7, 'Central': 1} Government of Tamil Nadu, School Education Department, Secretariat, Fort St. George
+7 {'State': 7} The State of Tamil Nadu, Human Resource Management Department, Fort St. George
+7 {'State': 7} Tamil Nadu Water Supply and Drainage Board (TWAD Board)
+7 {'State': 7} The Joint Commissioner, HR&CE
+7 {'State': 7} The District Collector, Theni District
+7 {'State': 7} The Secretary to Government, Health and Family Welfare Department, Secretariat, Fort St. George
+7 {'State': 7} The State of Tamil Nadu, Public Department, Fort St. George
+7 {'State': 6, 'Central': 1} Government of Tamil Nadu, Higher Education Department, Secretariat, Fort St. George
+6 {'State': 6} The Additional Chief Secretary to Government, Human Resource Management Department, Secretariat, Fort St. George
+6 {'State': 6} The District Collector, Tiruchirappalli District
+6 {'State': 6} The District Collector, Kancheepuram District
+6 {'State': 6} The District Collector, Ramanathapuram District
+6 {'State': 5, 'Private': 1} The District Collector, Krishnagiri District
+6 {'State': 6} Government of Tamil Nadu, Energy Department, Secretariat, Fort St. George
+6 {'State': 5, 'Central': 1} The State of Tamil Nadu, Highways and Minor Ports Department, Fort St. George
+6 {'State': 6} Tamil Nadu State Marketing Corporation Ltd. (TASMAC)
+6 {'State': 6} The State of Tamil Nadu, Department of Home, Prohibition and Excise, Fort St. George
+6 {'State': 6} The State of Tamil Nadu, Tourism, Culture and Religious Endowments Department, Fort St. George
+6 {'State': 5, 'Private': 1} The Commissioner, Hindu Religious and Charitable Endowments Department (HR&CE), Nungambakkam
+6 {'State': 6} The State of Tamil Nadu, Health and Family Welfare Department, Fort St. George
+6 {'State': 4, 'Private': 1, 'Central': 1} Government of Tamil Nadu, Human Resource Management Department, Secretariat, Fort St. George
+5 {'State': 5} The State of Tamil Nadu, Finance Department, Fort St. George
+5 {'State': 5} 2. The District Panchayat Officer
+5 {'State': 5} The District Collector, Namakkal District
+5 {'State': 5} The Inspector of Police
+5 {'State': 5} The Principal Secretary to Government, Home, Prohibition and Excise Department, Secretariat, Fort St. George
+5 {'State': 5} The State of Tamil Nadu, Agriculture and Farmers Welfare Department, Fort St. George
+5 {'State': 5} The Secretary to Government, School Education Department, Secretariat, Fort St. George
+4 {'State': 4} Chennai Metropolitan Development Authority (CMDA), Egmore
+4 {'State': 1, 'Central': 3} Union of India, Ministry of Health and Family Welfare
+4 {'State': 4} Tamil Nadu Public Service Commission, Frazer Bridge Road
+4 {'State': 4} The State of Tamil Nadu, Rural Development & Panchayat Raj Department, Fort St. George
+4 {'State': 4} The Secretary to Government, Rural Development and Panchayat Raj Department, Secretariat, Fort St. George
+4 {'State': 4} The District Collector, Dindigul District
+4 {'State': 4} The Secretary to Government, Energy Department, Secretariat, Fort St. George
+4 {'State': 4} Government of Tamil Nadu, Revenue and Disaster Management Department, Secretariat, Fort St. George
+4 {'State': 4} The District Collector, Villupuram District
+4 {'State': 4} The State of Tamil Nadu, Revenue Department, Fort St. George
+4 {'State': 4} The District Collector, Salem District
+4 {'State': 4} Government of Tamil Nadu, Home, Prohibition and Excise Department, Secretariat, Fort St. George
+4 {'State': 4} 2. The Commissioner of Police
+4 {'State': 4} The State of Tamil Nadu, Commercial Taxes and Registration Department, Fort St. George
+4 {'State': 4} The Principal Secretary to Government, Tourism, Culture and Religious Endowments Department, Secretariat, Fort St. George
+4 {'State': 4} Government of Tamil Nadu, Health and Family Welfare Department, Secretariat, Fort St. George
+4 {'State': 3, 'Private': 1} Government of Tamil Nadu, Personnel and Administrative Reforms Department, Secretariat, Fort St. George
+4 {'State': 4} The State of Tamil Nadu, Industries Department, Fort St. George
+4 {'State': 4} SIPCOT, Egmore
+4 {'State': 4} The State of Tamil Nadu, Public Works Department, Fort St. George
+4 {'State': 4} The State of Tamil Nadu, Social Welfare and Women Empowerment Department, Fort St. George
+4 {'State': 3, 'Central': 1} The Secretary to Government, Agriculture and Farmers Welfare Department, Secretariat, Fort St. George
+4 {'State': 4} The State of Tamil Nadu, Water Resources Department, Fort St. George
+4 {'State': 4} The Additional Chief Secretary to Government, Co-operation, Food and Consumer Protection Department, Secretariat, Fort St. George
+4 {'State': 4} Tamil Nadu Co-operative Milk Producers' Federation Ltd. (Aavin)
+3 {'State': 3} Government of Tamil Nadu, Housing and Urban Development Department, Secretariat, Fort St. George
+3 {'State': 3} Government of Tamil Nadu, Finance Department, Secretariat, Fort St. George
+3 {'State': 3} Government of Tamil Nadu, Municipal Administration and Water Supply Department, Secretariat, Fort St. George
+3 {'State': 3} The Additional Chief Secretary to Government, Municipal Administration and Water Supply Department, Secretariat, Fort St. George
+3 {'State': 3} The District Collector, Vellore District
+3 {'State': 3} The District Collector, Pudukkottai District
+3 {'State': 3} The Additional Chief Secretary to Government, Rural Development and Panchayat Raj Department, Secretariat, Fort St. George
+3 {'State': 3} Government of Tamil Nadu, Rural Development and Panchayat Raj Department, Secretariat, Fort St. George
+3 {'State': 3} The District Collector, Kanyakumari District
+3 {'State': 3} Government of Tamil Nadu, Adi Dravidar and Tribal Welfare Department, Secretariat, Fort St. George
+3 {'State': 3} 2. The District Adi Dravidar and Tribal Welfare Officer
+3 {'State': 3} The District Collector, Coimbatore District
+3 {'State': 3} The District Collector, Thoothukudi District
+3 {'State': 3} The State of Tamil Nadu, Adi Dravidar and Tribal Welfare Department, Fort St. George
+3 {'State': 3} The Principal Secretary to Government, Energy Department, Secretariat, Fort St. George
+3 {'State': 3} The District Collector, Cuddalore District
+3 {'State': 3} The District Collector, Thanjavur District
+3 {'State': 3} Government of Tamil Nadu, Revenue Department, Secretariat, Fort St. George
+3 {'State': 3} The Principal Secretary to Government, Highways and Minor Ports Department, Secretariat, Fort St. George
+3 {'State': 3} 2. The Superintendent of Police
+3 {'State': 3} The State of Tamil Nadu, Department of Commercial Taxes and Registration, Fort St. George
+3 {'State': 3} The State of Tamil Nadu, Personnel and Administrative Reforms Department, Fort St. George
+3 {'State': 3} Government of Tamil Nadu, Natural Resources Department, Secretariat, Fort St. George
+3 {'State': 3} The State of Tamil Nadu, Industries, Investment Promotion and Commerce Department, Fort St. George
+3 {'State': 3} The Secretary to Government, Industries, Investment Promotion and Commerce Department, Secretariat, Fort St. George
+3 {'State': 3} The Registrar, Vellore University
+3 {'State': 3} The Secretary to Government, Higher Education Department, Secretariat, Fort St. George
+3 {'State': 3} Anna University, Guindy
+3 {'State': 3} Government of Tamil Nadu, Social Welfare and Women Empowerment Department, Secretariat, Fort St. George
+3 {'State': 3} The State of Tamil Nadu, Co-operation, Food and Consumer Protection Department, Fort St. George
+3 {'State': 3} 2. The Joint Registrar of Co-operative Societies
+3 {'State': 3} The Additional Chief Secretary to Government, School Education Department, Secretariat, Fort St. George
+2 {'State': 2} The State of Tamil Nadu, Municipal Administration & Water Supply Department, Fort St. George
+2 {'State': 2} 2. The Executive Engineer, Water Resources Department
+2 {'State': 2} 2. The Joint Commissioner, HR&CE
+2 {'State': 2} 2. The Commissioner
+2 {'State': 2} The Secretary to Government, Finance Department, Secretariat, Fort St. George
+2 {'State': 2} 2. The Executive Officer, Arulmigu Mariamman Temple
+2 {'State': 2} The Additional Chief Secretary to Government, Transport Department, Secretariat, Fort St. George
+2 {'State': 1, 'Central': 1} The Principal Secretary to Government, Rural Development and Panchayat Raj Department, Secretariat, Fort St. George
+2 {'State': 2} The State of Tamil Nadu, Rural Development and Panchayat Raj Dept., Fort St. George
+2 {'State': 2} Tamil Nadu Generation and Distribution Corporation Ltd. (TANGEDCO), 144 Anna Salai
+2 {'State': 2} The District Collector, Virudhunagar District
+2 {'State': 2} The Tahsildar, Aranthangi Taluk
+2 {'State': 2} The State of Tamil Nadu, Labour and Employment Department, Fort St. George
+2 {'State': 1, 'Private': 1} The Tahsildar, Rasipuram Taluk
+2 {'State': 2} The Tahsildar, Pollachi Taluk
+2 {'State': 2} The Registrar, Kancheepuram University
+2 {'State': 1, 'Private': 1} The Principal Secretary to Government, Revenue and Disaster Management Dept., Secretariat, Fort St. George
+2 {'State': 2} The District Collector, Tiruvallur District
+2 {'State': 2} The Tahsildar, Gudiyatham Taluk
+2 {'State': 2} Government of Tamil Nadu, Revenue and Disaster Management Dept., Secretariat, Fort St. George
+2 {'State': 2} The Tahsildar, Usilampatti Taluk
+2 {'State': 2} The Tahsildar, Kovilpatti Taluk
+2 {'State': 2} The Additional Chief Secretary to Government, Revenue and Disaster Management Department, Secretariat, Fort St. George
+2 {'State': 2} The State of Tamil Nadu, Revenue & Disaster Management Department, Fort St. George
+2 {'State': 1, 'Private': 1} The Tahsildar, Attur Taluk
+2 {'State': 2} The Additional Chief Secretary to Government, Home, Prohibition and Excise Department, Secretariat, Fort St. George
+2 {'State': 2} 2. The Inspector of Police
+2 {'State': 2} Union of India, Ministry of Education
+2 {'State': 2} The State of Tamil Nadu, Youth Welfare and Sports Development Department, Fort St. George
+2 {'State': 2} Government of Tamil Nadu, Commercial Taxes and Registration Department, Secretariat, Fort St. George
+2 {'State': 2} The Additional Chief Secretary to Government, Commercial Taxes and Registration Department, Secretariat, Fort St. George
+2 {'State': 2} Government of Tamil Nadu, Tourism, Culture and Religious Endowments Department, Secretariat, Fort St. George
+2 {'State': 2} The State of Tamil Nadu, Health & Family Welfare Department, Fort St. George
+2 {'State': 2} The Principal Secretary to Government, Human Resource Management Department, Secretariat, Fort St. George
+2 {'State': 2} The Secretary to Government, Natural Resources Department, Secretariat, Fort St. George
+2 {'State': 2} The Principal Secretary to Government, Industries, Investment Promotion and Commerce Department, Secretariat, Fort St. George
+2 {'State': 2} Government of Tamil Nadu, Public Department, Secretariat, Fort St. George
+2 {'State': 2} The State of Tamil Nadu, Department of Public, Fort St. George
+2 {'State': 2} The Registrar, Thoothukudi University
+2 {'State': 2} The Registrar, Thanjavur University
+2 {'State': 2} The Registrar, Krishnagiri University
+2 {'State': 2} The State of Tamil Nadu, Water Resources Dept., Fort St. George
+2 {'State': 2} The State of Tamil Nadu, Social Welfare and Nutritious Meal Programme Department, Fort St. George
+2 {'State': 2} The Secretary to Government, Social Welfare and Women Empowerment Department, Secretariat, Fort St. George
+2 {'State': 2} The Principal Secretary to Government, Social Welfare and Women Empowerment Department, Secretariat, Fort St. George
+2 {'State': 2} The Additional Chief Secretary to Government, Social Welfare and Women Empowerment Department, Secretariat, Fort St. George
+2 {'State': 2} The Secretary to Government, Backward Classes & Minorities Welfare Department, Secretariat, Fort St. George
+2 {'State': 2} The Additional Chief Secretary to Government, Special Programme Implementation Department, Secretariat, Fort St. George
+2 {'State': 2} Government of Tamil Nadu, Environment, Climate Change and Forests Department, Secretariat, Fort St. George
+2 {'State': 2} The State of Tamil Nadu, Environment, Climate Change and Forests Department, Fort St. George
+2 {'State': 2} The Additional Chief Secretary to Government, Environment, Climate Change and Forests Department, Secretariat, Fort St. George
+2 {'State': 2} 2. The District Forest Officer
+2 {'State': 2} The State of Tamil Nadu, Agriculture Department, Fort St. George
+2 {'State': 2} Government of Tamil Nadu, Agriculture and Farmers Welfare Department, Secretariat, Fort St. George
+2 {'State': 2} The Secretary to Government, Water Resources Department, Secretariat, Fort St. George
+2 {'State': 2} Government of Tamil Nadu, Water Resources Department, Secretariat, Fort St. George
+2 {'State': 2} The Principal Secretary to Government, Co-operation, Food and Consumer Protection Department, Secretariat, Fort St. George
+2 {'State': 1, 'Central': 1} Government of Tamil Nadu, Co-operation, Food and Consumer Protection Department, Secretariat, Fort St. George
+2 {'State': 2} The Principal Secretary to Government, School Education Department, Secretariat, Fort St. George
+2 {'State': 2} The Principal Secretary to Government, Animal Husbandry, Dairying and Fisheries Department, Secretariat, Fort St. George
+2 {'State': 1, 'Private': 1} Government of Tamil Nadu, Information Technology and Digital Services Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Housing and Urban Development Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Housing and Urban Development Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Housing & Urban Development Department, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Housing and Urban Development Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Finance Dept., Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Housing and Urban Development Dept., Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Municipal Administration and Water Supply Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Department of Municipal Administration and Water Supply, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Department of Municipal Administration and Water Supply, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Transport Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Transport Department, Secretariat, Fort St. George
+1 {'State': 1} The Managing Director, Tamil Nadu State Transport Corporation (Tiruchirappalli) Ltd.
+1 {'State': 1} The Managing Director, Tamil Nadu State Transport Corporation (Virudhunagar) Ltd.
+1 {'State': 1} The Secretary to Government, Transport Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Rural Development & Panchayat Raj Department, Secretariat, Fort St. George
+1 {'State': 1} The Tahsildar, Tindivanam Taluk
+1 {'State': 1} The Secretary to Government, Department of Rural Development and Panchayat Raj, Secretariat, Fort St. George
+1 {'State': 1} 3. The Chief Educational Officer
+1 {'State': 1} The Secretary to Government, Adi Dravidar and Tribal Welfare Dept., Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Adi Dravidar and Tribal Welfare Dept., Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Adi Dravidar and Tribal Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Adi Dravidar and Tribal Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Adi Dravidar & Tribal Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} 2. The Tahsildar, Pollachi Taluk
+1 {'State': 1} The Additional Chief Secretary to Government, Department of Energy, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Energy Dept., Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Energy Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Energy Dept., Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Welfare of Differently Abled Persons Department, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Labour Welfare & Skill Development Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Labour Welfare & Skill Development Department, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Labour and Employment Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Labour and Employment Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Labour Welfare and Skill Development Dept., Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Labour Welfare and Skill Development Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Revenue & Disaster Management Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Revenue Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Revenue & Disaster Management Department, Secretariat, Fort St. George
+1 {'State': 1} The Tahsildar, Karaikudi Taluk
+1 {'State': 1} The State of Tamil Nadu, Department of Revenue and Disaster Management, Fort St. George
+1 {'State': 1} The Tahsildar, Melur Taluk
+1 {'State': 1} The District Collector, Karur District
+1 {'State': 1} 2. M/s. Sri Balaji Builders
+1 {'State': 1} The Principal Secretary to Government, Revenue Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Revenue and Disaster Management Department, Secretariat, Fort St. George
+1 {'State': 1} The Tahsildar, Palani Taluk
+1 {'State': 1} The State of Tamil Nadu, Highways and Minor Ports Dept., Fort St. George
+1 {'State': 1} The Secretary to Government, Department of Highways and Minor Ports, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Highways & Minor Ports Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Highways and Minor Ports Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Highways and Minor Ports Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Highways & Minor Ports Department, Fort St. George
+1 {'State': 1} The Secretary to Government, Highways and Minor Ports Department, Secretariat, Fort St. George
+1 {'State': 1} 3. The Revenue Divisional Officer
+1 {'State': 1} The Secretary to Government, Home, Prohibition and Excise Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Department of Home, Prohibition and Excise, Secretariat, Fort St. George
+1 {'State': 1} 2. The Director of School Education, College Road
+1 {'State': 1} Government of Tamil Nadu, Home, Prohibition and Excise Dept., Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Home, Prohibition & Excise Department, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Home, Prohibition and Excise Dept., Fort St. George
+1 {'State': 1} The Secretary to Government, Commercial Taxes and Registration Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Department of Commercial Taxes and Registration, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Department of Tourism, Culture and Religious Endowments, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Tourism, Culture and Religious Endowments Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Tourism, Culture & Religious Endowments Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Tourism, Culture and Religious Endowments Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Tourism, Culture & Religious Endowments Department, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Department of Health and Family Welfare, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Health & Family Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Health and Family Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Health & Family Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Health and Family Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The Tahsildar, Kumbakonam Taluk
+1 {'State': 1} 2. The Executive Engineer, PWD (Buildings)
+1 {'State': 1} The State of Tamil Nadu, Finance Dept., Fort St. George
+1 {'State': 1} 2. S. Ganesan
+1 {'State': 1} The Principal Secretary to Government, Department of Human Resource Management, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Department of Human Resource Management, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Department of Natural Resources, Secretariat, Fort St. George
+1 {'State': 1} The Tahsildar, Paramakudi Taluk
+1 {'State': 1} The Principal Secretary to Government, Natural Resources Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Industries Department, Secretariat, Fort St. George
+1 {'State': 1} The District Collector, Madurai District
+1 {'State': 1} The Additional Chief Secretary to Government, Natural Resources Department, Secretariat, Fort St. George
+1 {'State': 1} The District Collector, Sivagangai District
+1 {'State': 1} Government of Tamil Nadu, Industries Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Department of Planning and Development, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Planning and Development Dept., Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Planning and Development Department, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Industries Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Department of Industries, Investment Promotion and Commerce, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Industries, Investment Promotion & Commerce Department, Fort St. George
+1 {'State': 1} The District Collector, Erode District
+1 {'State': 1} Government of Tamil Nadu, Industries, Investment Promotion and Commerce Department, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Public Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Public Dept., Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Higher Education Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, School Education Dept., Secretariat, Fort St. George
+1 {'State': 1} The Registrar, Madurai University
+1 {'State': 1} 2. The Registrar, Kancheepuram University
+1 {'State': 1} Government of Tamil Nadu, Department of Higher Education, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Department of Higher Education, Fort St. George
+1 {'State': 1} 2. The Registrar, Theni University
+1 {'State': 1} The State of Tamil Nadu, Public Works Dept., Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Public Works Department, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Public Works Dept., Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Public Works Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Public Works Dept., Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Social Welfare & Women Empowerment Department, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Backward Classes, Most Backward Classes and Minorities Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Backward Classes, Most Backward Classes and Minorities Welfare Department, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Backward Classes and Minorities Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Department of Backward Classes and Minorities Welfare, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Backward Classes and Minorities Welfare Department, Fort St. George
+1 {'State': 1} 2. The Dean, Government Medical College Hospital
+1 {'State': 1} The Principal Secretary to Government, Backward Classes and Minorities Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Backward Classes and Minorities Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Special Programme Implementation Department, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Environment and Forests Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Department of Environment, Climate Change and Forests, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Environment and Forests Department, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Agriculture Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Agriculture and Farmers Welfare Dept., Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Agriculture and Farmers Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} The Secretary to Government, Agriculture Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Agriculture & Farmers Welfare Department, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Agriculture & Farmers Welfare Department, Secretariat, Fort St. George
+1 {'State': 1} 2. The District Differently Abled Welfare Officer
+1 {'State': 1} 2. The Regional Transport Officer
+1 {'State': 1} The State of Tamil Nadu, Handlooms and Textiles Department, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Handlooms and Textiles Department, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Water Resources Department, Secretariat, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Department of Water Resources, Secretariat, Fort St. George
+1 {'State': 1} The District Collector, Tirunelveli District
+1 {'State': 1} 2. The District Supply Officer
+1 {'State': 1} Government of Tamil Nadu, Department of Co-operation, Food and Consumer Protection, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Co-operation, Food & Consumer Protection Department, Secretariat, Fort St. George
+1 {'State': 1} 2. The Tahsildar, Lalgudi Taluk
+1 {'State': 1} 2. The Registrar, Chengalpattu University
+1 {'State': 1} The Registrar, Tiruchirappalli University
+1 {'State': 1} The Principal Secretary to Government, Department of Higher Education, Secretariat, Fort St. George
+1 {'State': 1} 2. The District Educational Officer
+1 {'State': 1} 2. The Chief Educational Officer
+1 {'State': 1} The Principal Secretary to Government, Department of Animal Husbandry, Dairying and Fisheries, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Animal Husbandry, Dairying and Fisheries Department, Secretariat, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Animal Husbandry, Dairying & Fisheries Department, Fort St. George
+1 {'State': 1} The State of Tamil Nadu, Animal Husbandry, Dairying and Fisheries Department, Fort St. George
+1 {'State': 1} The Principal Secretary to Government, Animal Husbandry, Dairying & Fisheries Department, Secretariat, Fort St. George
+1 {'State': 1} Government of Tamil Nadu, Department of Animal Husbandry, Dairying and Fisheries, Secretariat, Fort St. George
+1 {'Private': 1} The Secretary to Government, Human Resource Management Department, Secretariat, Fort St. George
+1 {'Private': 1} The Principal Secretary to Government, Revenue & Disaster Management Department, Secretariat, Fort St. George
+1 {'Private': 1} The Principal Secretary to Government, Industries, Investment Promotion and Commerce Dept., Secretariat, Fort St. George
+1 {'Private': 1} 3. The Joint Registrar of Co-operative Societies
+1 {'Central': 1} The State of Tamil Nadu, Department of School Education, Fort St. George
+1 {'Central': 1} The State of Tamil Nadu, Micro, Small and Medium Enterprises Department, Fort St. George
+1 {'Central': 1} The Additional Chief Secretary to Government, Public Department, Secretariat, Fort St. George
+1 {'Central': 1} 3. The Principal, Government Arts College
+1 {'Central': 1} 3. The District Adi Dravidar and Tribal Welfare Officer
+1 {'Central': 1} The Secretary to Government, Finance Dept., Secretariat, Fort St. George
+1 {'Central': 1} The Secretary to Government, Public Department, Secretariat, Fort St. George
+1 {'Central': 1} The Principal Secretary to Government, Energy Dept., Secretariat, Fort St. George
+1 {'State': 1} The Additional Chief Secretary to Government, Department of Agriculture and Farmers Welfare, Secretariat, Fort St. George
+1 {'State': 1} 2. The Member Secretary, Local Planning Authority

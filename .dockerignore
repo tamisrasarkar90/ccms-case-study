@@ -1,0 +1,6 @@
+.venv
+raw
+data/texts.json
+reports/predictions_all.json
+**/__pycache__
+.git

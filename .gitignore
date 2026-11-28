@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+raw/
+data/texts.json
+reports/predictions_all.json
+.DS_Store

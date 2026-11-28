@@ -1,0 +1,52 @@
+{
+  "rule_weight": 0.0,
+  "named_weight": 0.5,
+  "held_out_fold0": {
+    "files": 307,
+    "party_accuracy_vs_raw_labels": 0.958,
+    "party_accuracy_vs_audited_labels": 0.98,
+    "state_cases_caught (recall)": 1.0,
+    "department_accuracy_on_state_cases": 0.964,
+    "sent_to_review": 0.081,
+    "accuracy_when_not_flagged": 0.986,
+    "party_confusion (audited -> predicted)": {
+      "State": {
+        "State": 173
+      },
+      "Private": {
+        "Private": 77
+      },
+      "Central": {
+        "Central": 51,
+        "State": 6
+      }
+    }
+  },
+  "rules_only_fold0": {
+    "files": 307,
+    "party_accuracy_vs_raw_labels": 0.958,
+    "party_accuracy_vs_audited_labels": 0.98,
+    "state_cases_caught (recall)": 1.0,
+    "department_accuracy_on_state_cases": 0.892,
+    "sent_to_review": 0.094,
+    "accuracy_when_not_flagged": 0.942,
+    "party_confusion (audited -> predicted)": {
+      "State": {
+        "State": 173
+      },
+      "Private": {
+        "Private": 77
+      },
+      "Central": {
+        "Central": 51,
+        "State": 6
+      }
+    }
+  },
+  "label_audit_rows": 181,
+  "contradicted_party_by_labeller": {
+    "CELL-2": 30,
+    "CELL-3": 7,
+    "CELL-1": 6
+  }
+}
